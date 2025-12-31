@@ -1,0 +1,28 @@
+name: chegou
+description: Descrição do seu aplicativo
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Adicione outras dependências aqui
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Adicione outras dependências de desenvolvimento aqui
+
+flutter:
+  uses-material-design: true
+
+  # Fontes devem estar sob a seção flutter
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
+    # Adicione outras fontes aqui
